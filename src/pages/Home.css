@@ -1,0 +1,49 @@
+.home__hero {
+  text-align: center;
+  padding: 100px 0;
+  /* Можно добавить margin-bottom, чтобы оттолкнуть контент ниже */
+  margin-bottom: 60px; 
+}
+
+.home__hero h1 {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.home__subtitle {
+  font-size: 1.2rem;
+  color: var(--text-muted);
+  margin-bottom: 32px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Кнопка */
+.home__hero .btn {
+  margin-bottom: 60px; /* ВАЖНО: Отступ от кнопки до карточек */
+}
+
+.home__features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 32px;
+  /* padding-bottom удалён, так как отступы теперь управляются выше */
+}
+
+.feature {
+  background: var(--bg-card);
+  padding: 32px 24px; /* Чуть больше воздуха внутри карточек */
+  border-radius: 8px;
+  text-align: center;
+}
+
+.feature h3 {
+  margin-bottom: 12px;
+  color: var(--accent);
+}
+
+@media (max-width: 768px) {
+  .home__hero h1 { font-size: 2.2rem; }
+  .home__hero .btn { margin-bottom: 40px; } /* Чуть меньше на мобильных */
+}

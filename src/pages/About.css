@@ -1,0 +1,7 @@
+.about h2 { margin-bottom: 32px; }
+.about__content { display: flex; gap: 40px; align-items: center; flex-wrap: wrap; }
+.about__photo { flex: 1; min-width: 280px; border-radius: 8px; }
+.about__text { flex: 1.5; min-width: 300px; }
+.about__text p { margin-bottom: 16px; }
+.about__list { margin-top: 20px; padding-left: 20px; color: var(--text-muted); }
+.about__list li { margin-bottom: 8px; }

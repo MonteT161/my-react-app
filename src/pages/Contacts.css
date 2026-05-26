@@ -1,0 +1,9 @@
+.contacts h2 { margin-bottom: 32px; }
+.contacts__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+.contacts__info p { margin-bottom: 12px; font-size: 1.05rem; }
+.contacts__note { color: var(--accent); margin-top: 16px; font-style: italic; }
+.contacts__form { display: flex; flex-direction: column; gap: 16px; }
+.contacts__form input, .contacts__form textarea {
+  padding: 12px; background: var(--bg-card); border: 1px solid var(--border); color: var(--text-main); border-radius: 4px; font-size: 1rem;
+}
+@media (max-width: 768px) { .contacts__grid { grid-template-columns: 1fr; } }
